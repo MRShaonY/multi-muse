@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.7.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.7.0/MultiMuse.apk",
-  "notes": "Reference ধাঁচে নতুন UI — hero card, quick actions grid, account rows, bottom navigation।"
+  "versionCode": 16,
+  "versionName": "0.7.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.7.1/MultiMuse.apk",
+  "notes": "Icon পরিষ্কার করা হয়েছে — ছোট edit চিহ্ন, সবুজ Connected dot।"
 }
