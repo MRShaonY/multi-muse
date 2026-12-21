@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.1.0/MultiMuse.apk",
-  "notes": "Auto-approve অ্যাকাউন্ট priority পাবে, ঘুমন্তগুলো পালা করে যাচাই হবে।"
+  "versionCode": 26,
+  "versionName": "1.2.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.2.0/MultiMuse.apk",
+  "notes": "Drag & drop — কার্ড চেপে ধরে টেনে ক্রম বদলান। Auto-approve priority।"
 }
