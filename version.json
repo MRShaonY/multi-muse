@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.0/MultiMuse.apk",
-  "notes": "App lock — Settings থেকে PIN বসান, অ্যাপ খুলতে PIN লাগবে।"
+  "versionCode": 41,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.1/MultiMuse.apk",
+  "notes": "কার্ড ছোট, লেখা ছোট — এক স্ক্রিনে আরও বেশি অ্যাকাউন্ট। Auto এখন ⋮ এর ভেতরে।"
 }
