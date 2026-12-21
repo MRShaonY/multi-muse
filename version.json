@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.2.0/MultiMuse.apk",
-  "notes": "Drag & drop — কার্ড চেপে ধরে টেনে ক্রম বদলান। Auto-approve priority।"
+  "versionCode": 27,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.3.0/MultiMuse.apk",
+  "notes": "নতুন পরিষ্কার UI — এক hero card-এ সব stats, কম ভিড়।"
 }
