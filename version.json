@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.4.0/MultiMuse.apk",
-  "notes": "Auto approve চালু থাকলে অ্যাপ পেছনে জেগে থাকবে, স্ক্রিন বন্ধ থাকলেও কাজ করবে।"
+  "versionCode": 33,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.5.0/MultiMuse.apk",
+  "notes": "বক্স/গ্রুপ — concern অনুযায়ী অ্যাকাউন্ট সাজান, বক্সে চাপ দিলে শুধু ওই গ্রুপের অ্যাকাউন্ট।"
 }
