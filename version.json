@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.9.3",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.9.3/MultiMuse.apk",
-  "notes": "নতুন message নিজে থেকে যাচাই করে badge দেখাবে।"
+  "versionCode": 24,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.0.0/MultiMuse.apk",
+  "notes": "Auto-approve — ✎ বোতামে গিয়ে প্রতি অ্যাকাউন্টে চালু করুন।"
 }
