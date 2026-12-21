@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.0.0/MultiMuse.apk",
-  "notes": "Auto-approve — ✎ বোতামে গিয়ে প্রতি অ্যাকাউন্টে চালু করুন।"
+  "versionCode": 25,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.1.0/MultiMuse.apk",
+  "notes": "Auto-approve অ্যাকাউন্ট priority পাবে, ঘুমন্তগুলো পালা করে যাচাই হবে।"
 }
