@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "1.7.2",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.2/MultiMuse.apk",
-  "notes": "এক চাপে আপডেট — ডাউনলোড শেষ হলেই ইনস্টল আসবে, কার্ড ছোট।"
+  "versionCode": 43,
+  "versionName": "1.7.3",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.3/MultiMuse.apk",
+  "notes": "⇅ স্থির toggle — অন করলে অ্যাকাউন্টের সাজানো বদলাবে না, অফ থাকলে নতুন message আগে আসবে।"
 }
