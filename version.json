@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.9.2",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.9.2/MultiMuse.apk",
-  "notes": "নতুন message-এর সংখ্যা badge, unread অ্যাকাউন্ট সবার ওপরে, 3D কার্ড।"
+  "versionCode": 23,
+  "versionName": "0.9.3",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.9.3/MultiMuse.apk",
+  "notes": "নতুন message নিজে থেকে যাচাই করে badge দেখাবে।"
 }
