@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "1.7.4",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.4/MultiMuse.apk",
-  "notes": "নতুন অ্যাকাউন্টের Google লগইন এখন অ্যাপের ভেতরেই হবে, Chrome খুলবে না।"
+  "versionCode": 45,
+  "versionName": "1.7.5",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.5/MultiMuse.apk",
+  "notes": "নতুন অ্যাকাউন্ট যোগ করলে শুধু কার্ড আসবে, লগইন পেজ নিজে থেকে খুলবে না।"
 }
