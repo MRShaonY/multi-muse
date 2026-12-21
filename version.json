@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.5.2",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.5.2/MultiMuse.apk",
-  "notes": "ভয়েস পাঠানোর পর keyboard আর নিজে থেকে খুলবে না।"
+  "versionCode": 36,
+  "versionName": "1.5.3",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.5.3/MultiMuse.apk",
+  "notes": "নতুন message badge এখন আরও নির্ভুল — পুরোনো লোডিংকে নতুন বলে ধরবে না।"
 }
