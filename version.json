@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.2/MultiMuse.apk",
-  "notes": "Home page থেকে হঠাৎ Chrome খুলে যাওয়া বন্ধ।"
+  "versionCode": 49,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.3/MultiMuse.apk",
+  "notes": "অ্যাকাউন্টের ভেতর থেকেও নিজে থেকে Chrome খুলবে না, ডাউনলোড অ্যাপের ভেতরেই হবে।"
 }
