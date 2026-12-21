@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.3.0/MultiMuse.apk",
-  "notes": "নতুন পরিষ্কার UI — এক hero card-এ সব stats, কম ভিড়।"
+  "versionCode": 28,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.3.1/MultiMuse.apk",
+  "notes": "নতুন message যাচাই আরও নির্ভরযোগ্য — প্রতি ৫ সেকেন্ডে দেখবে।"
 }
