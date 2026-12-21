@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.3.4",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.3.4/MultiMuse.apk",
-  "notes": "অটো আপডেট এখন নিজে থেকেই যাচাই হবে, কোনো লিংক বসাতে হবে না। ডাউনলোড করে ওপর দিয়ে ইনস্টল করুন, slot আর লগইন থেকে যাবে।"
+  "versionCode": 9,
+  "versionName": "0.4.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.4.0/MultiMuse.apk",
+  "notes": "UI কমপ্যাক্ট করা হয়েছে — এক স্ক্রিনে এখন অনেক বেশি অ্যাকাউন্ট দেখা যাবে। ডাউনলোড করে ওপর দিয়ে ইনস্টল করুন, slot আর লগইন থেকে যাবে।"
 }
