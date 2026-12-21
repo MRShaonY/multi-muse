@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "1.7.5",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.5/MultiMuse.apk",
-  "notes": "নতুন অ্যাকাউন্ট যোগ করলে শুধু কার্ড আসবে, লগইন পেজ নিজে থেকে খুলবে না।"
+  "versionCode": 46,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.0/MultiMuse.apk",
+  "notes": "Muse-এর নাম automatically আসবে, ওপরে Auto toggle, নিচের tab-এ নতুন message-এর চিহ্ন।"
 }
