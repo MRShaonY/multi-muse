@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.1/MultiMuse.apk",
-  "notes": "কার্ড ছোট, লেখা ছোট — এক স্ক্রিনে আরও বেশি অ্যাকাউন্ট। Auto এখন ⋮ এর ভেতরে।"
+  "versionCode": 42,
+  "versionName": "1.7.2",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.2/MultiMuse.apk",
+  "notes": "এক চাপে আপডেট — ডাউনলোড শেষ হলেই ইনস্টল আসবে, কার্ড ছোট।"
 }
