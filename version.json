@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.1/MultiMuse.apk",
-  "notes": "নাম automatically Settings থেকে চালু/বন্ধ (শুরুতে বন্ধ)। ওপরে Auto toggle, tab-এ নতুন message-এর চিহ্ন।"
+  "versionCode": 48,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.2/MultiMuse.apk",
+  "notes": "Home page থেকে হঠাৎ Chrome খুলে যাওয়া বন্ধ।"
 }
