@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.3.3",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.3.3/MultiMuse.apk",
-  "notes": "Auto-approve বোতাম এখন কার্ডেই দেখা যাবে। সব ঘুমন্ত অ্যাকাউন্ট যাচাই হবে।"
+  "versionCode": 31,
+  "versionName": "1.3.4",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.3.4/MultiMuse.apk",
+  "notes": "লেখা ছোট আর গোছানো — standard app-এর মতো।"
 }
