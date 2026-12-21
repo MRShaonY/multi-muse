@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.3.4",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.3.4/MultiMuse.apk",
-  "notes": "লেখা ছোট আর গোছানো — standard app-এর মতো।"
+  "versionCode": 32,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.4.0/MultiMuse.apk",
+  "notes": "Auto approve চালু থাকলে অ্যাপ পেছনে জেগে থাকবে, স্ক্রিন বন্ধ থাকলেও কাজ করবে।"
 }
