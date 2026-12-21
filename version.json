@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "1.7.3",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.3/MultiMuse.apk",
-  "notes": "⇅ স্থির toggle — অন করলে অ্যাকাউন্টের সাজানো বদলাবে না, অফ থাকলে নতুন message আগে আসবে।"
+  "versionCode": 44,
+  "versionName": "1.7.4",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.4/MultiMuse.apk",
+  "notes": "নতুন অ্যাকাউন্টের Google লগইন এখন অ্যাপের ভেতরেই হবে, Chrome খুলবে না।"
 }
