@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "1.8.5",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.5/MultiMuse.apk",
-  "notes": "ওপরের top bar এখন স্থির থাকবে, scroll করলে শুধু অ্যাকাউন্টের তালিকা নড়বে।"
+  "versionCode": 52,
+  "versionName": "1.8.6",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.6/MultiMuse.apk",
+  "notes": "অ্যাকাউন্টের সাজানো by default স্থির থাকবে, চাইলে ⇅ স্থির চেপে বদলানো যাবে। Top bar স্থির।"
 }
