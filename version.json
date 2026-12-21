@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.8.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.8.0/MultiMuse.apk",
-  "notes": "Usage statistics (RAM/CPU/tabs) আর নতুন reply-র badge main screen-এ।"
+  "versionCode": 19,
+  "versionName": "0.8.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.8.1/MultiMuse.apk",
+  "notes": "Main screen compact — এক স্ক্রিনে ৩-৪টা অ্যাকাউন্ট, usage statistics, reply badge।"
 }
