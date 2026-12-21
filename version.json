@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.5.1",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.5.1/MultiMuse.apk",
-  "notes": "ক্র্যাশ ঠিক করা হয়েছে।"
+  "versionCode": 35,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.5.2/MultiMuse.apk",
+  "notes": "ভয়েস পাঠানোর পর keyboard আর নিজে থেকে খুলবে না।"
 }
