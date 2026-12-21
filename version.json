@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.5.3/MultiMuse.apk",
-  "notes": "নতুন message badge এখন আরও নির্ভুল — পুরোনো লোডিংকে নতুন বলে ধরবে না।"
+  "versionCode": 37,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.6.0/MultiMuse.apk",
+  "notes": "Backup আর Restore — অ্যাকাউন্টের সাজানো আর prompt ফাইলে সংরক্ষণ করুন।"
 }
