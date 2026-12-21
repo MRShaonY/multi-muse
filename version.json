@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.7.2",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.7.2/MultiMuse.apk",
-  "notes": "অ্যাকাউন্টের ক্রম বদলানো যাবে — ✎ বোতামে গিয়ে ওপরে/নিচে করুন। Icon-ও পরিষ্কার করা হয়েছে।"
+  "versionCode": 18,
+  "versionName": "0.8.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.8.0/MultiMuse.apk",
+  "notes": "Usage statistics (RAM/CPU/tabs) আর নতুন reply-র badge main screen-এ।"
 }
