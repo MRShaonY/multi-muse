@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.9.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.9.0/MultiMuse.apk",
-  "notes": "সবকিছু compact — usage 2x2 grid, ছোট কার্ড, এক স্ক্রিনে ৩টা অ্যাকাউন্ট।"
+  "versionCode": 21,
+  "versionName": "0.9.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.9.1/MultiMuse.apk",
+  "notes": "3D কার্ড — gradient আর shadow, compact layout।"
 }
