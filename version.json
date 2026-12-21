@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.9.1",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.9.1/MultiMuse.apk",
-  "notes": "3D কার্ড — gradient আর shadow, compact layout।"
+  "versionCode": 22,
+  "versionName": "0.9.2",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.9.2/MultiMuse.apk",
+  "notes": "নতুন message-এর সংখ্যা badge, unread অ্যাকাউন্ট সবার ওপরে, 3D কার্ড।"
 }
