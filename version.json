@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "1.6.2",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.6.2/MultiMuse.apk",
-  "notes": "Backup/Restore এখন Settings (⚙) এর ভেতরে, main screen পরিষ্কার।"
+  "versionCode": 40,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.7.0/MultiMuse.apk",
+  "notes": "App lock — Settings থেকে PIN বসান, অ্যাপ খুলতে PIN লাগবে।"
 }
