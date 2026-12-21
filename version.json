@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "1.8.6",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.6/MultiMuse.apk",
-  "notes": "অ্যাকাউন্টের সাজানো by default স্থির থাকবে, চাইলে ⇅ স্থির চেপে বদলানো যাবে। Top bar স্থির।"
+  "versionCode": 53,
+  "versionName": "1.8.7",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.7/MultiMuse.apk",
+  "notes": "আপডেট ডাউনলোড শেষ হলে ইনস্টল পেজ আসবে (installer ঠিক করা)।"
 }
