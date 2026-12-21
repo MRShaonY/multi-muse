@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.6.0/MultiMuse.apk",
-  "notes": "Backup আর Restore — অ্যাকাউন্টের সাজানো আর prompt ফাইলে সংরক্ষণ করুন।"
+  "versionCode": 38,
+  "versionName": "1.6.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.6.1/MultiMuse.apk",
+  "notes": "Connector connect এখন অ্যাকাউন্টের ভেতরেই হবে, Chrome-এ যাবে না।"
 }
