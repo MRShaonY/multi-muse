@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "1.8.7",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.7/MultiMuse.apk",
-  "notes": "আপডেট ডাউনলোড শেষ হলে ইনস্টল পেজ আসবে (installer ঠিক করা)।"
+  "versionCode": 54,
+  "versionName": "1.8.8",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.8/MultiMuse.apk",
+  "notes": "APK লিংকে চাপ দিলে সরাসরি ডাউনলোড ও ইনস্টল পেজ আসবে, ফাঁকা জানালা না।"
 }
