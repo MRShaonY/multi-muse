@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.4.1",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.4.1/MultiMuse.apk",
-  "notes": "Tab বদলানোর সময় অ্যাপ বন্ধ হয়ে যাওয়ার bug ঠিক করা হয়েছে, UI-ও কমপ্যাক্ট। ডাউনলোড করে ওপর দিয়ে ইনস্টল করুন, slot আর লগইন থেকে যাবে।"
+  "versionCode": 11,
+  "versionName": "0.4.2",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.4.2/MultiMuse.apk",
+  "notes": "Wipe বোতাম সরিয়ে দেওয়া হয়েছে, যাতে ভুলে চাপ পড়লেও session না মোছে। ডাউনলোড করে ওপর দিয়ে ইনস্টল করুন।"
 }
