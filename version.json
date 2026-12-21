@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.3/MultiMuse.apk",
-  "notes": "অ্যাকাউন্টের ভেতর থেকেও নিজে থেকে Chrome খুলবে না, ডাউনলোড অ্যাপের ভেতরেই হবে।"
+  "versionCode": 50,
+  "versionName": "1.8.4",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.8.4/MultiMuse.apk",
+  "notes": "যেই অ্যাকাউন্ট live আছে তার কার্ডে ● Live লেখা থাকবে।"
 }
