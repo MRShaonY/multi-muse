@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.6.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.6.0/MultiMuse.apk",
-  "notes": "সম্পূর্ণ নতুন premium UI — gradient header, search, bottom navigation। কার্ডে চাপ দিলেই অ্যাকাউন্ট খুলবে।"
+  "versionCode": 15,
+  "versionName": "0.7.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v0.7.0/MultiMuse.apk",
+  "notes": "Reference ধাঁচে নতুন UI — hero card, quick actions grid, account rows, bottom navigation।"
 }
