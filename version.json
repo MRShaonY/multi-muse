@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "2.0.9",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.9/MultiMuse.apk",
-  "notes": "অন্য অ্যাপে গেলেও আপলোড চলতে থাকবে। আপডেটার আগের মতোই।"
+  "versionCode": 75,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.0/MultiMuse.apk",
+  "notes": "অ্যাকাউন্টের ভিতরে থাকলেও unseen message-এর লাল +1/+2 দেখাবে। আপডেটার আগের মতোই।"
 }
