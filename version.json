@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "2.1.1",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.1/MultiMuse.apk",
-  "notes": "কাজ চললে ট্যাবের নামের পাশে ⏳ চিহ্ন থাকবে। আপডেটার আগের মতোই।"
+  "versionCode": 77,
+  "versionName": "2.1.2",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.2/MultiMuse.apk",
+  "notes": "Auto approve Allow বোতামও ধরবে। আপডেটার আগের মতোই।"
 }
