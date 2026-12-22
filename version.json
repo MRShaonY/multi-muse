@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "2.0.7",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.7/MultiMuse.apk",
-  "notes": "নিচের ট্যাব dynamic: যেটা খুলবেন সেটা প্রথমে, তার আগেরটা তারপর। আপডেটার আগের মতোই।"
+  "versionCode": 73,
+  "versionName": "2.0.8",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.8/MultiMuse.apk",
+  "notes": "ট্যাব বদলালেও আগের ট্যাব চলতে থাকবে, আপলোড শেষ হবে। আপডেটার আগের মতোই।"
 }
