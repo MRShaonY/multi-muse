@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "1.9.5",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.5/MultiMuse.apk",
-  "notes": "ভয়েস ঠিক + সব কার্ড ও বোতাম ছোট, বেশি অ্যাকাউন্ট এক স্ক্রিনে।"
+  "versionCode": 61,
+  "versionName": "1.9.6",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.6/MultiMuse.apk",
+  "notes": "Existing অ্যাকাউন্ট সিলেক্ট করে গ্রুপ করা যাবে।"
 }
