@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.0/MultiMuse.apk",
-  "notes": "অ্যাকাউন্টের ভিতরে থাকলেও unseen message-এর লাল +1/+2 দেখাবে। আপডেটার আগের মতোই।"
+  "versionCode": 76,
+  "versionName": "2.1.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.1/MultiMuse.apk",
+  "notes": "কাজ চললে ট্যাবের নামের পাশে ⏳ চিহ্ন থাকবে। আপডেটার আগের মতোই।"
 }
