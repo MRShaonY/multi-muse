@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "1.9.3",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.3/MultiMuse.apk",
-  "notes": "আপডেট ডাউনলোড অ্যাপের নিজের জায়গায় হবে, ইনস্টল পেজ আসবে।"
+  "versionCode": 59,
+  "versionName": "1.9.4",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.4/MultiMuse.apk",
+  "notes": "ভয়েস লেখা মাঝপথে কেটে যাওয়া ঠিক করা হয়েছে।"
 }
