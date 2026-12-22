@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "2.0.4",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.4/MultiMuse.apk",
-  "notes": "ফাইল/PDF ডাউনলোড আরও ভালোভাবে ধরা। আপডেটার আগের মতোই।"
+  "versionCode": 70,
+  "versionName": "2.0.5",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.5/MultiMuse.apk",
+  "notes": "অ্যাকাউন্ট খুললেই নিজে থেকে refresh হয়ে latest আসবে। আপডেটার আগের মতোই।"
 }
