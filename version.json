@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.0/MultiMuse.apk",
-  "notes": "আপডেট অ্যাপ নিজে ডাউনলোড করে ইনস্টল পেজ আনবে।"
+  "versionCode": 66,
+  "versionName": "2.0.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.1/MultiMuse.apk",
+  "notes": "কার্ড চেপে ধরে সিলেক্ট করে Add to group করা যাবে।"
 }
