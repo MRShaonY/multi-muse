@@ -1,6 +1,6 @@
 {
-  "versionCode": 70,
-  "versionName": "2.0.5",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.5/MultiMuse.apk",
-  "notes": "অ্যাকাউন্ট খুললেই নিজে থেকে refresh হয়ে latest আসবে। আপডেটার আগের মতোই।"
+  "versionCode": 71,
+  "versionName": "2.0.6",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.6/MultiMuse.apk",
+  "notes": "নিচের ট্যাবে unseen message-এর সংখ্যা +1, +2 লাল রঙে দেখাবে। আপডেটার আগের মতোই।"
 }
