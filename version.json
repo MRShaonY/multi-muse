@@ -1,6 +1,6 @@
 {
-  "versionCode": 66,
-  "versionName": "2.0.1",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.1/MultiMuse.apk",
-  "notes": "কার্ড চেপে ধরে সিলেক্ট করে Add to group করা যাবে।"
+  "versionCode": 67,
+  "versionName": "2.0.2",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.0.2/MultiMuse.apk",
+  "notes": "ব্যাটারি ফিক্স, লগইন লেখা ঠিক, কার্ডের রঙ বাছা যাবে। আপডেটার আগের মতোই।"
 }
