@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "2.1.5",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.5/MultiMuse.apk",
-  "notes": "Main screen-এ ⚡Auto চিহ্ন দেখাবে। আপডেটার আগের মতোই।"
+  "versionCode": 81,
+  "versionName": "2.1.6",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.6/MultiMuse.apk",
+  "notes": "Auto approve সংখ্যা main screen-এ, পেছনে যাচাই জোরদার। আপডেটার আগের মতোই।"
 }
