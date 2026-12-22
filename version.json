@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "1.9.4",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.4/MultiMuse.apk",
-  "notes": "ভয়েস লেখা মাঝপথে কেটে যাওয়া ঠিক করা হয়েছে।"
+  "versionCode": 60,
+  "versionName": "1.9.5",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.5/MultiMuse.apk",
+  "notes": "ভয়েস ঠিক + সব কার্ড ও বোতাম ছোট, বেশি অ্যাকাউন্ট এক স্ক্রিনে।"
 }
