@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "1.9.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.0/MultiMuse.apk",
-  "notes": "Chat থেকে PDF/ফাইল ডাউনলোড ঠিক করা হয়েছে।"
+  "versionCode": 56,
+  "versionName": "1.9.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v1.9.1/MultiMuse.apk",
+  "notes": "Installer সুরক্ষা: অনুমতি আগেভাগে যাচাই, ডাউনলোড মাঝপথে থামলেও ইনস্টল পেজ ফিরবে।"
 }
