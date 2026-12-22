@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "2.1.9",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.1.9/MultiMuse.apk",
-  "notes": "Auto approve ভুল সংখ্যা ঠিক, Review বোতাম ধরবে। আপডেটার আগের মতোই।"
+  "versionCode": 85,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.2.0/MultiMuse.apk",
+  "notes": "Auto approve ভুয়া সংখ্যা বন্ধ। আপডেটার আগের মতোই।"
 }
