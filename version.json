@@ -1,6 +1,6 @@
 {
-  "versionCode": 101,
-  "versionName": "2.3.6",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.6/MultiMuse.apk",
-  "notes": "হোমে আসল activity দেখাবে, যেমন Publishing new version / Opening...। আপডেটার আগের মতোই।"
+  "versionCode": 102,
+  "versionName": "2.3.7",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.7/MultiMuse.apk",
+  "notes": "আপলোড/মেসেজ/কাজ চলা অ্যাকাউন্ট sleep হবে না — অন্য অ্যাকাউন্ট বা WhatsApp/Facebook-এ গেলেও কাজ শেষ পর্যন্ত চলবে। আপডেটার আগের মতোই।"
 }
