@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "2.3.8",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.8/MultiMuse.apk",
-  "notes": "Muse browser-এর PIN/password input-এ tap করলে keyboard আসবে। আপডেটার আগের মতোই।"
+  "versionCode": 104,
+  "versionName": "2.3.9",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.9/MultiMuse.apk",
+  "notes": "অ্যাকাউন্ট বদলালে blank grey পেজ ঠিক করা, অকারণে বেশি live tab জমা বন্ধ। আপডেটার আগের মতোই।"
 }
