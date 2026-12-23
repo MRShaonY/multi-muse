@@ -1,6 +1,6 @@
 {
-  "versionCode": 95,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.0/MultiMuse.apk",
-  "notes": "Always allow আগে, সৎ approve count, আসল ডাউনলোড নাম। আপডেটার আগের মতোই।"
+  "versionCode": 96,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.1/MultiMuse.apk",
+  "notes": "আপলোড ব্যাকগ্রাউন্ডে চলবে, APK সরাসরি install, সৎ count। আপডেটার আগের মতোই।"
 }
