@@ -1,6 +1,6 @@
 {
-  "versionCode": 98,
-  "versionName": "2.3.3",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.3/MultiMuse.apk",
-  "notes": "উপরের বক্সগুলো fixed, শুধু অ্যাকাউন্ট লিস্ট scroll হবে। আপডেটার আগের মতোই।"
+  "versionCode": 99,
+  "versionName": "2.3.4",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.4/MultiMuse.apk",
+  "notes": "হোম স্ক্রিন আরও ছোট/কমপ্যাক্ট, একসঙ্গে বেশি অ্যাকাউন্ট দেখা যাবে। আপডেটার আগের মতোই।"
 }
