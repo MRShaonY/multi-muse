@@ -1,6 +1,6 @@
 {
-  "versionCode": 102,
-  "versionName": "2.3.7",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.7/MultiMuse.apk",
-  "notes": "আপলোড/মেসেজ/কাজ চলা অ্যাকাউন্ট sleep হবে না — অন্য অ্যাকাউন্ট বা WhatsApp/Facebook-এ গেলেও কাজ শেষ পর্যন্ত চলবে। আপডেটার আগের মতোই।"
+  "versionCode": 103,
+  "versionName": "2.3.8",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.8/MultiMuse.apk",
+  "notes": "Muse browser-এর PIN/password input-এ tap করলে keyboard আসবে। আপডেটার আগের মতোই।"
 }
