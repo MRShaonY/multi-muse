@@ -1,6 +1,6 @@
 {
-  "versionCode": 97,
-  "versionName": "2.3.2",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.2/MultiMuse.apk",
-  "notes": "ব্যাকগ্রাউন্ড আপলোড কাটবে না। আপডেটার আগের মতোই।"
+  "versionCode": 98,
+  "versionName": "2.3.3",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.3/MultiMuse.apk",
+  "notes": "উপরের বক্সগুলো fixed, শুধু অ্যাকাউন্ট লিস্ট scroll হবে। আপডেটার আগের মতোই।"
 }
