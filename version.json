@@ -1,6 +1,6 @@
 {
-  "versionCode": 100,
-  "versionName": "2.3.5",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.5/MultiMuse.apk",
-  "notes": "Browsing চললে হোমে 🌐 Browsing করছে দেখাবে, নতুন message নয়। আপডেটার আগের মতোই।"
+  "versionCode": 101,
+  "versionName": "2.3.6",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.6/MultiMuse.apk",
+  "notes": "হোমে আসল activity দেখাবে, যেমন Publishing new version / Opening...। আপডেটার আগের মতোই।"
 }
