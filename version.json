@@ -1,6 +1,6 @@
 {
-  "versionCode": 89,
-  "versionName": "2.2.4",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.2.4/MultiMuse.apk",
-  "notes": "Statistics রিপোর্ট যোগ। আপডেটার আগের মতোই।"
+  "versionCode": 90,
+  "versionName": "2.2.5",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.2.5/MultiMuse.apk",
+  "notes": "Statistics হিসাব স্থায়ী, ব্যাটারি সাশ্রয়, একটাই যাচাই loop। আপডেটার আগের মতোই।"
 }
