@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "2.3.15",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.15/MultiMuse.apk",
-  "notes": "Rollback: v2.3.13-এর ভাঙা layout বাদ, আগের v2.3.12-এর bar ফিরিয়ে আনা হয়েছে। লগইন আগের মতোই থাকবে।"
+  "versionCode": 111,
+  "versionName": "2.3.16",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.16/MultiMuse.apk",
+  "notes": "শুধু ✎ পেন্সিলে চাপ দিলেই নাম edit খুলবে, নামের লেখা/খালি জায়গায় চাপ দিলে কিছু হবে না। Layout আগের চলা version-এর মতোই, আপডেটার অপরিবর্তিত।"
 }
