@@ -1,6 +1,6 @@
 {
-  "versionCode": 106,
-  "versionName": "2.3.11",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.11/MultiMuse.apk",
-  "notes": "ভিডিও দ্রুত খোলার জন্য: অন্য tab-এর media pause, hardware rendering, media cache। কাজ চলা tab sleep হবে না। আপডেটার আগের মতোই।"
+  "versionCode": 107,
+  "versionName": "2.3.12",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.12/MultiMuse.apk",
+  "notes": "Auto আর refresh বাটনের মাঝে ফাঁক — একটায় চাপ দিলে আরেকটায় লাগবে না। আপডেটার আগের মতোই।"
 }
