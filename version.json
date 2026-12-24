@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "2.3.10",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.10/MultiMuse.apk",
-  "notes": "Browser takeover-এ উপরের bar ছোট, নিচের account chips লুকানো — browser-এর জায়গা বেশি। আপডেটার আগের মতোই।"
+  "versionCode": 106,
+  "versionName": "2.3.11",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.11/MultiMuse.apk",
+  "notes": "ভিডিও দ্রুত খোলার জন্য: অন্য tab-এর media pause, hardware rendering, media cache। কাজ চলা tab sleep হবে না। আপডেটার আগের মতোই।"
 }
