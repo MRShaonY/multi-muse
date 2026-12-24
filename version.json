@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "2.3.12",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.12/MultiMuse.apk",
-  "notes": "Auto আর refresh বাটনের মাঝে ফাঁক — একটায় চাপ দিলে আরেকটায় লাগবে না। আপডেটার আগের মতোই।"
+  "versionCode": 108,
+  "versionName": "2.3.13",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.13/MultiMuse.apk",
+  "notes": "উপরে Auto/refresh-এর কাছে চাপ দিলে নাম বদলানোর popup আর খুলবে না — শুধু নাম/✎-তে চাপ দিলেই খুলবে। আপডেটার আগের মতোই।"
 }
