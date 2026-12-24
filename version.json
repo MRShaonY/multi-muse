@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "2.3.13",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.13/MultiMuse.apk",
-  "notes": "উপরে Auto/refresh-এর কাছে চাপ দিলে নাম বদলানোর popup আর খুলবে না — শুধু নাম/✎-তে চাপ দিলেই খুলবে। আপডেটার আগের মতোই।"
+  "versionCode": 110,
+  "versionName": "2.3.15",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.15/MultiMuse.apk",
+  "notes": "Rollback: v2.3.13-এর ভাঙা layout বাদ, আগের v2.3.12-এর bar ফিরিয়ে আনা হয়েছে। লগইন আগের মতোই থাকবে।"
 }
