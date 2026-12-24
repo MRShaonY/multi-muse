@@ -1,6 +1,6 @@
 {
-  "versionCode": 111,
-  "versionName": "2.3.16",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.16/MultiMuse.apk",
-  "notes": "শুধু ✎ পেন্সিলে চাপ দিলেই নাম edit খুলবে, নামের লেখা/খালি জায়গায় চাপ দিলে কিছু হবে না। Layout আগের চলা version-এর মতোই, আপডেটার অপরিবর্তিত।"
+  "versionCode": 113,
+  "versionName": "2.3.18",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.18/MultiMuse.apk",
+  "notes": "Stable v2.3.12-তে ফেরত। শুধু switcher/Auto/refresh লুকানোর নিয়মটা বন্ধ, যাতে নিচের নামের সারি সবসময় থাকে। লগইন আগের মতোই।"
 }
