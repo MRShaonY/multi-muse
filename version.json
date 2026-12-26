@@ -1,6 +1,6 @@
 {
-  "versionCode": 122,
-  "versionName": "2.3.27",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.27/MultiMuse.apk",
-  "notes": "Select mode থেকে বের হওয়া ঠিক: সব unselect করলে বা back চাপলে select mode বন্ধ, card চাপলে অ্যাকাউন্ট খুলবে। Scroll-এ card overlap/selection বদলানোও ঠিক। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
+  "versionCode": 123,
+  "versionName": "2.3.28",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.28/MultiMuse.apk",
+  "notes": "Home screen card-এর নতুন Soft Tint finishing: হালকা tint card, রঙিন দাগ ও avatar, গাঢ় লেখা। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
 }
