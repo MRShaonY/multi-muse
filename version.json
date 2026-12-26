@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "2.3.21",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.21/MultiMuse.apk",
-  "notes": "Group-এর অ্যাকাউন্ট মূল পেজে আর দেখাবে না, শুধু group box খুললে দেখাবে। মূল পেজে search করলে group-এর অ্যাকাউন্টও খুঁজে পাওয়া যাবে। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
+  "versionCode": 117,
+  "versionName": "2.3.22",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.22/MultiMuse.apk",
+  "notes": "Group তৈরির popup ঠিক করা: keyboard নিজে উঠবে, নাম খালি থাকলে popup ও selection থাকবে, বাতিল করলেও selection থাকবে। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
 }
