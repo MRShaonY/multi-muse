@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "2.3.22",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.22/MultiMuse.apk",
-  "notes": "Group তৈরির popup ঠিক করা: keyboard নিজে উঠবে, নাম খালি থাকলে popup ও selection থাকবে, বাতিল করলেও selection থাকবে। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
+  "versionCode": 118,
+  "versionName": "2.3.23",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.23/MultiMuse.apk",
+  "notes": "Group popup-এ তৈরি group-এর list, চাপ দিলেই যোগ হবে; keyboard নিজে উঠবে। Auto-approve এখন Always allow-এর জন্য অপেক্ষা করে, plain Allow শেষ উপায়। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
 }
