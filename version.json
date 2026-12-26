@@ -1,6 +1,6 @@
 {
-  "versionCode": 119,
-  "versionName": "2.3.24",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.24/MultiMuse.apk",
-  "notes": "Edit popup-এ group থেকে বের করার বাটন: বাটন চেপে সংরক্ষণ করলেই অ্যাকাউন্ট মূল পেজে ফিরবে। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
+  "versionCode": 120,
+  "versionName": "2.3.25",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.25/MultiMuse.apk",
+  "notes": "Auto-approve: একই card দ্বিতীয় দফায় এলেও Always allow-এর জন্য আবার অপেক্ষা করবে, অপেক্ষা ছাড়া plain Allow চাপবে না। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
 }
