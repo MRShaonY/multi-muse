@@ -1,6 +1,6 @@
 {
-  "versionCode": 123,
-  "versionName": "2.3.28",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.28/MultiMuse.apk",
-  "notes": "Home screen card-এর নতুন Soft Tint finishing: হালকা tint card, রঙিন দাগ ও avatar, গাঢ় লেখা। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
+  "versionCode": 124,
+  "versionName": "2.3.29",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.29/MultiMuse.apk",
+  "notes": "অ্যাকাউন্টের ভেতরে উপরে পুরো নাম দেখাবে, লম্বা নামে লেখা ছোট হবে, কেটে যাবে না। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
 }
