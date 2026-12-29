@@ -1,6 +1,6 @@
 {
-  "versionCode": 124,
-  "versionName": "2.3.29",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.29/MultiMuse.apk",
-  "notes": "অ্যাকাউন্টের ভেতরে উপরে পুরো নাম দেখাবে, লম্বা নামে লেখা ছোট হবে, কেটে যাবে না। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
+  "versionCode": 125,
+  "versionName": "2.3.30",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.30/MultiMuse.apk",
+  "notes": "Statistics-এ Token/Usage: সব অ্যাকাউন্টের weekly %, reset, additional token page থেকে পড়ে দেখাবে, ২ দিন পরপর auto check। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
 }
