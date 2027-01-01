@@ -1,6 +1,6 @@
 {
-  "versionCode": 125,
-  "versionName": "2.3.30",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.30/MultiMuse.apk",
-  "notes": "Statistics-এ Token/Usage: সব অ্যাকাউন্টের weekly %, reset, additional token page থেকে পড়ে দেখাবে, ২ দিন পরপর auto check। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
+  "versionCode": 126,
+  "versionName": "2.3.31",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.31/MultiMuse.apk",
+  "notes": "Token check Menu-Settings-General রাস্তা ঠিক, অগ্রগতি দেখাবে; প্রতিটা অ্যাকাউন্টের login cookie profile অনুযায়ী সংরক্ষণ। মূল অ্যাপ/layout/switcher/Auto/refresh/updater অপরিবর্তিত।"
 }
