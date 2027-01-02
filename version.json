@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "2.3.33",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.33/MultiMuse.apk",
-  "notes": "নিচের switcher-এ ৮টা অ্যাকাউন্ট ৩ লাইনে এক screen-এই ধরবে, বড় নামে ডানদিকে scroll লাগবে না। বাকি সব অপরিবর্তিত।"
+  "versionCode": 129,
+  "versionName": "2.3.34",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.34/MultiMuse.apk",
+  "notes": "নিচের switcher থেকে ডানদিকে scroll সরানো: ৮টা অ্যাকাউন্ট ৩ লাইনে এক screen-এই ধরবে। বাকি সব অপরিবর্তিত।"
 }
