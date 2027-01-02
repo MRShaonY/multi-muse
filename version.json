@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "2.3.34",
-  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.34/MultiMuse.apk",
-  "notes": "নিচের switcher থেকে ডানদিকে scroll সরানো: ৮টা অ্যাকাউন্ট ৩ লাইনে এক screen-এই ধরবে। বাকি সব অপরিবর্তিত।"
+  "versionCode": 130,
+  "versionName": "2.3.35",
+  "apkUrl": "https://github.com/MRShaonY/multi-muse/releases/download/v2.3.35/MultiMuse.apk",
+  "notes": "ডানদিকে drawer: অ্যাকাউন্টের ভেতর থেকেই সব অ্যাকাউন্টের তালিকা টেনে এনে সরাসরি যাওয়া যাবে। নিচের ৮টা chip ও বাকি সব অপরিবর্তিত।"
 }
